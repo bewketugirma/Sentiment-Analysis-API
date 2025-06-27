@@ -1,4 +1,4 @@
-# File: README.md
+# README.md
 
 # Sentiment Analysis Pipeline with FastAPI and Swagger Documentation
 

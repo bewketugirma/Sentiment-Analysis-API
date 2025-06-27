@@ -5,6 +5,8 @@ import os
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="Sentiment Analysis API",
     description="A simple API to predict the sentiment (positive or negative) of movie reviews using a Logistic Regression model with TF-IDF vectorization.",
