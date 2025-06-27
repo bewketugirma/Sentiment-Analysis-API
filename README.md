@@ -78,7 +78,7 @@ This provides an interactive interface to:
 - Try out the API directly from the browser
 
 ## Notes
-- The dataset in `train.py` is a small synthetic example. In practice, use a subset of the IMDb dataset (e.g., 5,000 samples) from sources like Kaggle.
+- The dataset in `train.py` is 5,000 samples.
 - The model uses TF-IDF vectorization with a maximum of 5,000 features and stop-word removal.
 - The `models/` directory will be created automatically to store the trained model and vectorizer.
 - Ensure the `models/` directory contains the trained model and vectorizer before running `predict.py` or the FastAPI server.
