@@ -1,5 +1,5 @@
 # File: README.md
-markdown
+
 # Sentiment Analysis Pipeline with FastAPI and Swagger Documentation
 
 This project implements a sentiment analysis pipeline using scikit-learn to classify movie reviews as positive or negative, with a command-line interface and a FastAPI endpoint with Swagger documentation.
